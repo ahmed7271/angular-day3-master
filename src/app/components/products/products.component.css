@@ -1,0 +1,109 @@
+.products-container {
+  padding: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+h2 {
+  color: #2c3e50;
+  font-size: 1.8rem;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #7f8c8d;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.filter-section {
+  margin-bottom: 25px;
+}
+
+.filter-section label {
+  color: #2c3e50;
+  margin-right: 10px;
+  font-weight: 500;
+}
+
+.filter-section select {
+  background: white;
+  border: 2px solid #ddd;
+  padding: 8px 15px;
+  border-radius: 5px;
+  color: #2c3e50;
+  font-size: 0.95rem;
+  cursor: pointer;
+}
+
+.filter-section select:focus {
+  outline: none;
+  border-color: #3498db;
+}
+
+.products-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.products-table th {
+  background: black;
+  color: white;
+  padding: 12px;
+  text-align: left;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.products-table td {
+  padding: 12px;
+  border-bottom: 1px solid #ecf0f1;
+  color: #2c3e50;
+}
+
+.products-table tr:hover td {
+  background: #f8f9fa;
+}
+
+.products-table tr.low-stock {
+  background: #fff3cd;
+}
+
+.products-table tr.low-stock:hover td {
+  background: #ffe69c;
+}
+
+.price {
+  color: #27ae60;
+  font-weight: 600;
+}
+
+.qty-warning {
+  color: #f39c12;
+  font-weight: 700;
+}
+
+.buy-btn {
+  background: black;
+  color: white;
+  border: none;
+  padding: 6px 20px;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.buy-btn:hover:not(:disabled) {
+  background: #2980b9;
+}
+
+.buy-btn:disabled {
+  background: #bdc3c7;
+  cursor: not-allowed;
+}
